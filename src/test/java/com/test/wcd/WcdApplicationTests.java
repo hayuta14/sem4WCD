@@ -1,0 +1,13 @@
+package com.test.wcd;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class WcdApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
